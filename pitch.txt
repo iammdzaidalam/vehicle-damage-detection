@@ -1,0 +1,52 @@
+IDEA ELEVATOR PITCH SUBMISSION
+
+==================================================
+PART 1: 1-SLIDER PPT CONTENT
+==================================================
+
+Title: AI-Driven Vehicle Damage Assessment System
+Domain: Engineering (E-Track) / InsurTech
+
+[PROBLEM STATEMENT]
+*   Manual vehicle inspections are slow (days to process), subjective (human error), and prone to fraud.
+*   Insurers bleed money on operational costs; customers suffer from delayed claims.
+
+[SOLUTION]
+*   An automated, real-time damage detection platform.
+*   Instantly identifies, classifies, and assesses vehicle damage from a single photo.
+
+[TECHNOLOGY STACK]
+*   AI Model: YOLOv8 (Fine-tuned for Automotive Defects)
+*   Backend: FastAPI (High-performance inference)
+*   Frontend: React/Vite (Modern, responsive UI with Glassmorphism)
+*   Key Features: Live Camera, Functional vs. Cosmetic Analysis, Severity Scoring.
+
+[IMPACT & USP]
+*   Speed: Assessment in <2 seconds vs. days.
+*   Accuracy: consistent, data-driven severity grading (Low/Medium/High/Critical).
+*   Transparency: Visual bounding boxes and detailed defect reports build trust.
+
+==================================================
+PART 2: VIDEO SCRIPT (60-90 Seconds)
+==================================================
+
+[0:00-0:15] - THE HOOK
+"Every year, insurance companies lose billions to inefficiency and fraud, while customers wait weeks just to get their car claims approved. Steps are missed, scratches are ignored, or minor dents are exaggerated. The manual inspection process is broken, slow, and outdated."
+
+[0:15-0:30] - THE SOLUTION
+"Presenting our solution: A Next-Generation Vehicle Damage Assessment System. We utilize flexible, high-speed Artificial Intelligence to bring the inspection expert right into your smartphone. No waiting for surveyors, no subjective guessing."
+
+[0:30-0:60] - HOW IT WORKS (THE TECH)
+"Here’s how it works. A user simply uploads a photo or uses our live camera module.
+Behind the scenes, our FastAPI backend routes this data to a custom-trained YOLOv8 Computer Vision model.
+In milliseconds, it doesn't just 'see' the car—it understands it.
+It detects specific issues like Dents, Scratches, and Shattered Glass.
+It doesn't stop there. It automatically classifies severity—telling you if a damage is merely cosmetic or critically functional.
+Our modern React frontend displays this instant analysis with precise bounding boxes and a detailed severity report."
+
+[0:60-0:90] - IMPACT & CLOSING
+"The result?
+For Insurers: Reduced operational costs and fraud mitigation.
+For Customers: Instant transparency and faster claim settlements.
+We aren't just building an app; we are building the future of automated inspections.
+Thank you."
